@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GitHub Learning - Task Manager</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1><i class="fab fa-github"></i> GitHub Learning Project</h1>
+        <p class="subtitle">Interactive Task Manager - Practice Git Commands</p>
+      </header>
+
+      <section class="git-commands">
+        <h2>
+          <i class="fas fa-terminal"></i> Essential Git Commands to Practice
+        </h2>
+        <div class="command-list">
+          <div class="command">
+            <strong>Initialize Repository</strong>
+            <p><code>git init</code> - Start tracking your project</p>
+          </div>
+          <div class="command">
+            <strong>Stage Changes</strong>
+            <p><code>git add .</code> - Add all files to staging</p>
+          </div>
+          <div class="command">
+            <strong>Commit Changes</strong>
+            <p><code>git commit -m "message"</code> - Save your changes</p>
+          </div>
+          <div class="command">
+            <strong>Push to GitHub</strong>
+            <p><code>git push origin main</code> - Upload to GitHub</p>
+          </div>
+          <div class="command">
+            <strong>Check Status</strong>
+            <p><code>git status</code> - See what's changed</p>
+          </div>
+          <div class="command">
+            <strong>View History</strong>
+            <p><code>git log</code> - See commit history</p>
+          </div>
+        </div>
+      </section>
+
+      <main>
+        <div class="input-section">
+          <input
+            type="text"
+            id="taskInput"
+            placeholder="Enter a new task (e.g., 'Learn git commit')"
+          />
+          <button id="addTaskBtn"><i class="fas fa-plus"></i> Add Task</button>
+        </div>
+
+        <div class="filter-section">
+          <button class="filter-btn active" data-filter="all">All Tasks</button>
+          <button class="filter-btn" data-filter="pending">Pending</button>
+          <button class="filter-btn" data-filter="completed">Completed</button>
+        </div>
+
+        <div class="task-list" id="taskList">
+          <!-- Tasks will be added here dynamically -->
+        </div>
+
+        <div class="stats">
+          <div class="stat-item">
+            <div class="stat-value" id="totalTasks">0</div>
+            <div class="stat-label">Total Tasks</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-value" id="completedTasks">0</div>
+            <div class="stat-label">Completed</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-value" id="pendingTasks">0</div>
+            <div class="stat-label">Pending</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-value" id="gitCommits">0</div>
+            <div class="stat-label">Git Commits</div>
+          </div>
+        </div>
+
+        <div class="git-practice">
+          <h3><i class="fas fa-code-branch"></i> Git Practice Exercise</h3>
+          <p>Try these steps with this project:</p>
+          <ol>
+            <li>
+              Clone this repository: <code>git clone [repository-url]</code>
+            </li>
+            <li>
+              Create a new branch:
+              <code>git checkout -b feature/new-feature</code>
+            </li>
+            <li>Make changes to the CSS or JavaScript files</li>
+            <li>
+              Commit your changes:
+              <code>git commit -m "Added new feature"</code>
+            </li>
+            <li>
+              Push to GitHub: <code>git push origin feature/new-feature</code>
+            </li>
+          </ol>
+        </div>
+      </main>
+
+      <footer>
+        <p>
+          Practice Git: Clone, modify, commit, and push to your GitHub
+          repository!
+        </p>
+        <p>Current time in Harare: <span id="currentTime"></span></p>
+        <p class="git-status">
+          Git Status: <span id="gitStatus">Ready to commit!</span>
+        </p>
+      </footer>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
